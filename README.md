@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/omnipotence0101/omnipotence0101/main/lantern-mobile.webp">
-  <img src="https://raw.githubusercontent.com/omnipotence0101/omnipotence0101/main/lantern.webp" width="100%" alt="O M N I — You don’t have to find me. Sometimes, I’ll find you first. A traveler carries a lantern toward a light in the mountains.">
+  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/omnipotence0101/omnipotence0101/main/galaxy-mobile.webp">
+  <img src="https://raw.githubusercontent.com/omnipotence0101/omnipotence0101/main/galaxy.webp" width="100%" alt="O M N I — You don’t have to find me. Sometimes, I’ll find you first. A silver-blue spiral galaxy glows around a golden core.">
 </picture>
 
 ## Free help with open-source software, in your language
